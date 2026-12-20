@@ -95,9 +95,11 @@ python3 training/test.py \
 
 If you use this code, please cite the paper.
 
-@article{cai2025open,
+@inproceedings{cai2026open,
   title={Open Set Face Forgery Detection via Dual-Level Evidence Collection},
   author={Cai, Zhongyi and Gernon, Bryce and Bao, Wentao and Li, Yifan and Wright, Matthew and Kong, Yu},
-  journal={arXiv preprint arXiv:2512.04331},
-  year={2025}
+  booktitle={2026 IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG)},
+  pages={1--10},
+  year={2026},
+  organization={IEEE}
 }
